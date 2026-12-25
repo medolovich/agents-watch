@@ -1,0 +1,6 @@
+{
+  "name": "agents-watch",
+  "version": "0.1.0",
+  "description": "Панель с ходом работы фоновых агентов: статус, время, последний шаг",
+  "types": "./types/index.d.ts"
+}

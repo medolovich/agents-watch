@@ -1,0 +1,5 @@
+{
+  "name": "agents-watch",
+  "owner": { "name": "medolovich" },
+  "plugins": [{ "name": "agents-watch", "source": "./" }]
+}
